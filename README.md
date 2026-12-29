@@ -81,3 +81,12 @@ repo:
 
 ### Disable CSRF for pure API sites
 If you use only bearer tokens (no cookies), CSRF is not needed and can be disabled.
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
