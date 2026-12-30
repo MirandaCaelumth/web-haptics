@@ -101,3 +101,24 @@ Report bugs via https://github.com/MirandaCaelumth/web-haptics/issues
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## Code Style
+
+web-haptics follows standard code style conventions:
+
+- **Java**: Google Java Format (enforced by `spotless`)
+- **Kotlin**: ktlint with `.editorconfig`
+- **SQL**: Uppercase keywords, 2-space indent, trailing commas
+
+### Check & Fix
+```bash
+# Check style
+./mvnw spotless:check
+
+# Auto-fix
+./mvnw spotless:apply
+
+# Static analysis
+./mvnw checkstyle:check pmd:check spotbugs:check
+```
