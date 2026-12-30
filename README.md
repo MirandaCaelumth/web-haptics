@@ -90,3 +90,14 @@ Thanks to these awesome open-source projects:
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## ⚠️ Disclaimer
+This repo is for technical research only.
+Users must obey local laws and website terms of service.
+Illegal usage is prohibited. All liabilities belong to users.
+## 📌 Feedback
+Report bugs via https://github.com/MirandaCaelumth/web-haptics/issues
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
